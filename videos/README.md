@@ -25,6 +25,29 @@
 
 样帧与补帧测试片段见 [ai-manju/samples](https://github.com/Brambleaaaaaa/ai-manju/tree/main/samples)。
 
+### 《死河》EP01
+
+[![《死河》EP01 封面](./death-river/poster.jpg)](https://github.com/Brambleaaaaaa/portfolio/releases/tag/death-river-ep01)
+
+原创美恐世界观 AI 漫剧。
+
+- 时长 3 分 35 秒 ｜ 2560×1440 ｜ 中文
+- 下载：[DeathRiver_EP01.mp4](https://github.com/Brambleaaaaaa/portfolio/releases/download/death-river-ep01/DeathRiver_EP01.mp4)
+
+### 国风仙侠 · 30 秒打斗
+
+[![国风仙侠打斗封面](./guofeng-duel/poster.jpg)](./guofeng-duel/guofeng-duel-30s-1080p.mp4)
+
+- 时长 30 秒 ｜ 1920×1080 / 30fps ｜ 全音轨（配音 + 配乐 + 音效）
+- 文件：[guofeng-duel-30s-1080p.mp4](./guofeng-duel/guofeng-duel-30s-1080p.mp4)
+
+### 《恶孽》· 可灵 AI 短片
+
+[![《恶孽》封面](./enie/poster.jpg)](https://github.com/Brambleaaaaaa/portfolio/releases/tag/enie-final)
+
+- 时长 2 分 17 秒 ｜ 2560×1440 ｜ 可灵生成
+- 下载：[Enie_Final.mp4](https://github.com/Brambleaaaaaa/portfolio/releases/download/enie-final/Enie_Final.mp4)
+
 ## 游戏影像
 
 - 《世界终焉之时》Steam 商店页预告与截图：<https://store.steampowered.com/app/5111560/>
