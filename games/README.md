@@ -6,6 +6,7 @@
 
 | 项目 | 类型 | 引擎 | 状态 | 入口 |
 |---|---|---|---|---|
+| [今天也要正常下班](./normal-workday) | 第一人称叙事 / 厂区探索 | Unity | Windows 离线试玩 | [项目页](./normal-workday) |
 | [世界终焉之时 Endfaryth](./endfaryth) | 剧情向视觉小说 / JRPG | Ren'Py | Steam Demo | [Steam](https://store.steampowered.com/app/5111560/) |
 | [罪船 The Evil Ship](./evil-ship) | 叙事冒险 / 文字 AVG | — | Demo | [项目页](./evil-ship) |
 | [已离开工位](./left-the-desk) | 动作 / Game Jam | — | 已上线 | [TapTap](https://tap.cn/lDNloJuU9) |
@@ -15,6 +16,8 @@
 | [云汐](./yunxi) | 2D 平台跳跃 / 解谜 | Unity（规划） | 策划中 | 本目录 |
 
 ## 包体下载
+
+- [今天也要正常下班 · 试玩说明](./normal-workday)
 
 较大的 Windows 包体放在本仓库的 Releases 中，不进入 Git 历史：
 
