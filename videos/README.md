@@ -9,7 +9,7 @@
 [![2015 桌面叙事试片](./2015-desktop-narrative/desktop-preview.jpg)](./2015-desktop-narrative)
 
 - 63 秒 ｜ 1920×1080 ｜ 无声版，界面与镜头节奏测试。
-- [查看作品与发布信息](./2015-desktop-narrative)
+- [查看作品](./2015-desktop-narrative) · [下载无声试片](https://github.com/Brambleaaaaaa/portfolio/releases/download/desktop-2015-preview/2015-desktop-preview-silent.mp4)
 
 ## 世界终焉之时 · 宣传 PV
 
