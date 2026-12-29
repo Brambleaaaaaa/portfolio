@@ -1,4 +1,4 @@
-<p align="center"><img src="./assets/xmas/hdr_root.svg" width="100%" alt="作品集 · Merry Christmas"></p>
+<p align="center"><a href="https://github.com/Brambleaaaaaa"><img src="https://github.com/Brambleaaaaaa/Brambleaaaaaa/raw/main/assets/portfolio-banner.svg" width="100%" alt="Bramble · Utoecho Games Portfolio"></a></p>
 
 <div align="center">
 
@@ -13,6 +13,14 @@
 </div>
 
 ---
+
+## 最新项目
+
+| 类别 | 作品 | 入口 |
+|---|---|---|
+| 游戏 | 今天也要正常下班 · Unity 离线试玩 | [normal-workday](https://github.com/Brambleaaaaaa/normal-workday) |
+| 3D 美术 | 角色、怪物、场景与模型原件 | [3d-art-showcase](https://github.com/Brambleaaaaaa/3d-art-showcase) |
+| 影视 | 桌面叙事试片与选定作品 | [cinematic-lab](https://github.com/Brambleaaaaaa/cinematic-lab) |
 
 ## 总纲
 
