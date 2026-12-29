@@ -18,9 +18,9 @@
 
 | 类别 | 作品 | 入口 |
 |---|---|---|
-| 游戏 | 今天也要正常下班 · Unity 离线试玩 | [normal-workday](https://github.com/Brambleaaaaaa/normal-workday) |
+| 游戏 | 今天也要正常下班 · Unity 离线试玩 | [游戏项目](./games/normal-workday) |
 | 3D 美术 | 角色、怪物、场景与模型原件 | [3d-art-showcase](https://github.com/Brambleaaaaaa/3d-art-showcase) |
-| 影视 | 桌面叙事试片与选定作品 | [cinematic-lab](https://github.com/Brambleaaaaaa/cinematic-lab) |
+| 影视 | 桌面叙事试片与选定作品 | [影视作品](./videos/2015-desktop-narrative) |
 
 ## 总纲
 
@@ -47,6 +47,7 @@
 
 | 作品 | 类型 | 状态 | 入口 |
 |---|---|---|---|
+| [今天也要正常下班](./games/normal-workday) | 第一人称叙事 / 厂区探索 | Windows 离线试玩 | [项目页](./games/normal-workday) |
 | [世界终焉之时 Endfaryth](./games/endfaryth) | 剧情向视觉小说 / JRPG | Steam Demo | [Steam](https://store.steampowered.com/app/5111560/) |
 | [罪船 The Evil Ship](./games/evil-ship) | 叙事冒险 / 文字 AVG | Demo | [项目页](./games/evil-ship) |
 | [已离开工位](./games/left-the-desk) | 动作 / Game Jam | 已上线 | [TapTap](https://tap.cn/lDNloJuU9) |
