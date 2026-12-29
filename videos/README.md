@@ -4,6 +4,13 @@
 
 这里汇总视频类作品：AI 漫剧、游戏影像与剪辑。
 
+## 我在 2015 年用 GPT 做游戏 · 桌面叙事试片
+
+[![2015 桌面叙事试片](./2015-desktop-narrative/desktop-preview.jpg)](./2015-desktop-narrative)
+
+- 63 秒 ｜ 1920×1080 ｜ 无声版，界面与镜头节奏测试。
+- [查看作品与发布信息](./2015-desktop-narrative)
+
 ## 世界终焉之时 · 宣传 PV
 
 [![PV 海报](./endfaryth-pv-poster.jpg)](https://github.com/Brambleaaaaaa/portfolio/releases/tag/endfaryth-pv)
