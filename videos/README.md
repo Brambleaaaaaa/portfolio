@@ -4,6 +4,16 @@
 
 这里汇总视频类作品：AI 漫剧、游戏影像与剪辑。
 
+## 最新成片 · 2027 年 1 月
+
+| 作品 | 时长与规格 | 入口 |
+|---|---|---|
+| <a href="./evil-ship-trailer"><img src="./evil-ship-trailer/poster.jpg" width="220" alt="罪船最终宣传片"></a><br>**《罪船》· 谁能回港** | 90 秒 · 1080p60 | [作品页](./evil-ship-trailer) · [成片](https://github.com/Brambleaaaaaa/portfolio/releases/download/evil-ship-trailer-final/EvilShip_Final_Trailer_90s.mp4) |
+| <a href="./relva-null-00"><img src="./relva-null-00/poster.jpg" width="220" alt="RELVA.NULL.00"></a><br>**RELVA.NULL.00 · 绫波零** | 1 分 40 秒 · 1080p30 | [作品页](./relva-null-00) · [成片](https://github.com/Brambleaaaaaa/portfolio/releases/download/relva-null-00-final/RELVA_NULL_00_Final_02.mp4) |
+| <a href="./q01-interest-card"><img src="./q01-interest-card/poster.jpg" width="220" alt="Q-01 EP01"></a><br>**Q-01 EP01 · 解开耳机线** | 5 分 58 秒 · 1080p30 | [作品页](./q01-interest-card) · [成片](https://github.com/Brambleaaaaaa/portfolio/releases/download/q01-interest-card-ep01/Q01_EP01_Interest_Card.mp4) |
+
+成片以 GitHub Releases 保存，仓库内只放介绍与预览封面。
+
 ## 我在 2015 年用 GPT 做游戏 · 桌面叙事试片
 
 [![2015 桌面叙事试片](./2015-desktop-narrative/desktop-preview.jpg)](./2015-desktop-narrative)
@@ -65,7 +75,7 @@
 
 B 站主页：<https://b23.tv/x1DKl5q>
 
-> 成片体积较大，统一放在视频平台，仓库只保留管线、样帧与说明。
+> 大体积成片存放于 GitHub Releases 或视频平台，仓库保留样帧与说明。
 
 ---
 

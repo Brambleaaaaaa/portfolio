@@ -20,7 +20,10 @@
 |---|---|---|
 | 游戏 | 今天也要正常下班 · Unity 离线试玩 | [游戏项目](./games/normal-workday) |
 | 3D 美术 | 角色、怪物、场景与模型原件 | [3d-art-showcase](https://github.com/Brambleaaaaaa/3d-art-showcase) |
-| 影视 | 桌面叙事试片与选定作品 | [影视作品](./videos/2015-desktop-narrative) |
+| 影视 | 罪船 · 谁能回港（最终宣传片） | [作品页](./videos/evil-ship-trailer) |
+| 影视 | RELVA.NULL.00 · 绫波零（概念短片） | [作品页](./videos/relva-null-00) |
+| 自媒体 | Q-01 EP01 · 解开耳机线（经验分享） | [作品页](./videos/q01-interest-card) |
+| 影视 | 桌面叙事试片与选定作品 | [影视作品](./videos) |
 
 ## 总纲
 
@@ -70,6 +73,9 @@
 ## 运营
 
 ### 账号运营
+
+**抖音个人自媒体账号：1.3 万粉丝（2027 年 1 月）。** 方向为独立游戏、AIGC 影视、AI 创作经验及互动小游戏。
+
 
 <table>
 <tr>

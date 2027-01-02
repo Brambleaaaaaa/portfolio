@@ -11,6 +11,12 @@
 - 状态：Demo
 - 剧本全文：[罪船 · 剧本](../../screenplays/03_罪船_剧本.docx)
 
+## 最终宣传片 · 谁能回港
+
+[![最终宣传片封面](../../videos/evil-ship-trailer/poster.jpg)](../../videos/evil-ship-trailer/README.md)
+
+90 秒 · 1080p60 · 开场钢琴版。[观看 / 下载](https://github.com/Brambleaaaaaa/portfolio/releases/download/evil-ship-trailer-final/EvilShip_Final_Trailer_90s.mp4) · [作品页](../../videos/evil-ship-trailer/README.md)
+
 ## 宣传图
 
 | 横版 | 竖版 |
