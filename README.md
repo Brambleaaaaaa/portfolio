@@ -1,4 +1,4 @@
-<p align="center"><a href="https://github.com/Brambleaaaaaa"><img src="https://github.com/Brambleaaaaaa/Brambleaaaaaa/raw/main/assets/portfolio-banner.svg" width="100%" alt="Bramble · Utoecho Games Portfolio"></a></p>
+<p align="center"><img src="./assets/xmas/hdr_root.svg" width="100%" alt="作品集 · Merry Christmas"></p>
 
 <div align="center">
 
